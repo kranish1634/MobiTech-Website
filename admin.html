@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>MobiTech — Admin</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+	<style>
+		body { background:#f4f6f8; }
+		.sidebar { background:#212529; color:#fff; min-height:100vh; padding:1rem; }
+		.sidebar a { color:#bfc8cf; display:block; padding:.5rem .75rem; border-radius:6px; text-decoration:none; }
+		.sidebar a.active, .sidebar a:hover { background:#343a40; color:#fff; }
+		main { padding:1.25rem; }
+		.card { border-radius:8px; }
+		.table-actions button { margin-right:.35rem; }
+		@media (max-width:767px){ .sidebar { position:static; min-height:auto; } }
+	</style>
+</head>
+<body>
+	<div class="container-fluid">
+		<div class="row g-0">
+			<nav class="col-12 col-md-2 sidebar">
+				<div class="text-center mb-3">
+					<img src="image/logo/website.png" alt="MobiTech" style="height:48px">
+					<div class="small text-muted mt-1">Admin Panel</div>
+				</div>
+				<a href="#dashboard" class="nav-link active" data-tab="dashboard"><i class="bi bi-speedometer2 me-2"></i>Dashboard</a>
+				<a href="#products" class="nav-link" data-tab="products"><i class="bi bi-box-seam me-2"></i>Products</a>
+				<a href="#vendors" class="nav-link" data-tab="vendors"><i class="bi bi-truck me-2"></i>Vendors</a>
+				<hr style="border-color:#2b2f33">
+				<a href="index.html" class="nav-link"><i class="bi bi-house me-2"></i>View site</a>
+			</nav>
+
+			<main class="col-12 col-md-10">
+				<header class="d-flex justify-content-between align-items-center mb-3">
+					<h4 class="mb-0">Admin</h4>
+					<div>
+						<button class="btn btn-outline-secondary btn-sm me-2" id="refreshBtn"><i class="bi bi-arrow-clockwise"></i></button>
+						<a href="admin-login.html" class="btn btn-outline-danger btn-sm"><i class="bi bi-box-arrow-right"></i> Logout</a>
+					</div>
+				</header>
+
+				<!-- Tabs -->
+				<section id="dashboard" class="admin-section">
+					<div class="row">
+						<div class="col-md-4">
+							<div class="card p-3 mb-3">
+								<h6 class="mb-2">Products</h6>
+								<div class="fs-4 fw-bold">16</div>
+								<div class="text-muted small">Active products</div>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="card p-3 mb-3">
+								<h6 class="mb-2">Orders</h6>
+								<div class="fs-4 fw-bold">124</div>
+								<div class="text-muted small">Total orders</div>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="card p-3 mb-3">
+								<h6 class="mb-2">Vendors</h6>
+								<div class="fs-4 fw-bold">8</div>
+								<div class="text-muted small">Active vendors</div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section id="products" class="admin-section" style="display:none;">
+					<div class="d-flex justify-content-between align-items-center mb-2">
+						<h5 class="mb-0">Products</h5>
+						<button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#addProductModal"><i class="bi bi-plus"></i> Add Product</button>
+					</div>
+					<div class="card">
+						<div class="table-responsive">
+							<table class="table table-striped table-hover mb-0" id="productsTable">
+								<thead>
+									<tr><th>#</th><th>Name</th><th>Brand</th><th>Vendor</th><th>Price</th><th>Stock</th><th>Actions</th></tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td>1</td>
+										<td>Samsung Galaxy S23 Ultra</td>
+										<td>Samsung</td>
+										<td>Galaxy Distributors</td>
+										<td>104999</td>
+										<td>12</td>
+										<td class="table-actions">
+											<button class="btn btn-sm btn-outline-secondary btn-edit"><i class="bi bi-pencil"></i></button>
+											<button class="btn btn-sm btn-outline-danger btn-delete"><i class="bi bi-trash"></i></button>
+										</td>
+									</tr>
+									<tr>
+										<td>2</td>
+										<td>Apple iPhone 15</td>
+										<td>Apple</td>
+										<td>Apple Partners</td>
+										<td>72999</td>
+										<td>2</td>
+										<td class="table-actions">
+											<button class="btn btn-sm btn-outline-secondary btn-edit"><i class="bi bi-pencil"></i></button>
+											<button class="btn btn-sm btn-outline-danger btn-delete"><i class="bi bi-trash"></i></button>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</section>
+
+				<section id="vendors" class="admin-section" style="display:none;">
+					<div class="d-flex justify-content-between align-items-center mb-2">
+						<h5 class="mb-0">Vendors</h5>
+					</div>
+					<div class="card p-3">
+						<ul class="list-group list-group-flush" id="vendorsList">
+							<li class="list-group-item d-flex justify-content-between align-items-center">
+								Galaxy Distributors <span class="badge bg-success">Active</span>
+							</li>
+							<li class="list-group-item d-flex justify-content-between align-items-center">
+								Apple Partners <span class="badge bg-success">Active</span>
+							</li>
+						</ul>
+					</div>
+				</section>
+
+			</main>
+		</div>
+	</div>
+
+	<!-- Add Product Modal -->
+	<div class="modal fade" id="addProductModal" tabindex="-1" aria-hidden="true">
+		<div class="modal-dialog">
+			<form class="modal-content" id="addProductForm">
+				<div class="modal-header">
+					<h5 class="modal-title">Add Product</h5>
+					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+				</div>
+				<div class="modal-body">
+					<div class="mb-2">
+						<label class="form-label">Name</label>
+						<input class="form-control" id="pName" required>
+					</div>
+					<div class="mb-2">
+						<label class="form-label">Brand</label>
+						<input class="form-control" id="pBrand" required>
+					</div>
+					<div class="mb-2">
+						<label class="form-label">Vendor</label>
+						<input class="form-control" id="pVendor" required>
+					</div>
+					<div class="mb-2">
+						<label class="form-label">Price (INR)</label>
+						<input class="form-control" id="pPrice" type="number" min="0" required>
+					</div>
+					<div class="mb-2">
+						<label class="form-label">Stock</label>
+						<input class="form-control" id="pStock" type="number" min="0" required>
+					</div>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+					<button type="submit" class="btn btn-primary">Add</button>
+				</div>
+			</form>
+		</div>
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+	<script>
+	// Minimal admin JS
+	(function(){
+		// simple tab switch
+		const links = document.querySelectorAll('.sidebar a[data-tab]');
+		links.forEach(a=>{
+			a.addEventListener('click', function(e){
+				e.preventDefault();
+				links.forEach(x=>x.classList.remove('active'));
+				this.classList.add('active');
+				const tab = this.getAttribute('data-tab');
+				document.querySelectorAll('.admin-section').forEach(s => s.style.display = 'none');
+				const show = document.getElementById(tab);
+				if (show) show.style.display = 'block';
+			});
+		});
+
+		// products CRUD (client-side, simple)
+		const productsTable = document.getElementById('productsTable').querySelector('tbody');
+
+		function createRow(data){
+			const tr = document.createElement('tr');
+			tr.innerHTML = `<td></td>
+				<td>${escapeHtml(data.name)}</td>
+				<td>${escapeHtml(data.brand)}</td>
+				<td>${escapeHtml(data.vendor)}</td>
+				<td>${Number(data.price)}</td>
+				<td>${Number(data.stock)}</td>
+				<td class="table-actions">
+					<button class="btn btn-sm btn-outline-secondary btn-edit"><i class="bi bi-pencil"></i></button>
+					<button class="btn btn-sm btn-outline-danger btn-delete"><i class="bi bi-trash"></i></button>
+				</td>`;
+			return tr;
+		}
+		function refreshIndexes(){
+			Array.from(productsTable.children).forEach((tr,i)=> tr.children[0].innerText = i+1);
+		}
+
+		// add product
+		document.getElementById('addProductForm').addEventListener('submit', function(e){
+			e.preventDefault();
+			const data = {
+				name: document.getElementById('pName').value.trim(),
+				brand: document.getElementById('pBrand').value.trim(),
+				vendor: document.getElementById('pVendor').value.trim(),
+				price: document.getElementById('pPrice').value || 0,
+				stock: document.getElementById('pStock').value || 0
+			};
+			productsTable.appendChild(createRow(data));
+			refreshIndexes();
+			// reset & close
+			this.reset();
+			const modal = bootstrap.Modal.getInstance(document.getElementById('addProductModal'));
+			if (modal) modal.hide();
+		});
+
+		// delegate edit/delete
+		productsTable.addEventListener('click', function(e){
+			const btn = e.target.closest('button');
+			if (!btn) return;
+			const row = btn.closest('tr');
+			if (btn.classList.contains('btn-delete')){
+				if (confirm('Delete this product?')) { row.remove(); refreshIndexes(); }
+				return;
+			}
+			if (btn.classList.contains('btn-edit')){
+				// simple inline edit: convert cells to inputs and swap buttons
+				if (row.dataset.editing === '1') return;
+				row.dataset.editing = '1';
+				const cells = row.querySelectorAll('td');
+				// name,brand,vendor,price,stock at indices 1..5
+				for (let i=1;i<=5;i++){
+					const val = cells[i].innerText.trim();
+					cells[i].innerHTML = `<input class="form-control form-control-sm" value="${escapeHtml(val)}">`;
+				}
+				const actions = row.querySelector('.table-actions');
+				actions.innerHTML = `<button class="btn btn-sm btn-success btn-save me-1"><i class="bi bi-check"></i></button>
+					<button class="btn btn-sm btn-secondary btn-cancel"><i class="bi bi-x"></i></button>`;
+				return;
+			}
+			if (btn.classList.contains('btn-save')){
+				const cells = row.querySelectorAll('td');
+				for (let i=1;i<=5;i++){
+					const input = cells[i].querySelector('input');
+					if (input) cells[i].innerText = input.value.trim();
+				}
+				row.dataset.editing = '0';
+				row.querySelector('.table-actions').innerHTML = `<button class="btn btn-sm btn-outline-secondary btn-edit"><i class="bi bi-pencil"></i></button>
+					<button class="btn btn-sm btn-outline-danger btn-delete"><i class="bi bi-trash"></i></button>`;
+				refreshIndexes();
+				return;
+			}
+			if (btn.classList.contains('btn-cancel')){
+				location.reload(); // simple cancel: reload to discard edits
+			}
+		});
+
+		// small helpers
+		document.getElementById('refreshBtn').addEventListener('click', ()=> location.reload());
+		function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":"&#39;"}[c])); }
+
+		// init indexes
+		refreshIndexes();
+	})();
+	</script>
+</body>
+</html>

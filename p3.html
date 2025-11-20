@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnePlus 11R - Product Details | MobiTech</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="image/logo/website.png" alt="MobiTech Logo" style="height:56px;width:auto;" class="mb-2">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html"><i class="bi bi-box-seam me-1"></i> Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="categories.html"><i class="bi bi-grid me-1"></i> Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="deals.html"><i class="bi bi-tags me-1"></i> Deals</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <div class="input-group me-3">
+                        <input type="text" class="form-control" placeholder="Search products...">
+                        <button class="btn btn-primary" type="button"><i class="bi bi-search"></i></button>
+                    </div>
+                    <a href="wishlist.html" class="me-4 position-relative d-flex align-items-center" title="Wishlist" style="background:none;border:none;">
+                        <i class="bi bi-heart-fill fs-5 text-danger"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                    </a>
+                    <a href="cart.html" class="me-4 position-relative d-flex align-items-center" title="Cart" style="background:none;border:none;">
+                        <i class="bi bi-cart4 fs-5 text-primary"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                    </a>
+                    <a href="account.html" class="btn btn-link d-flex align-items-center p-0 m-0" title="Account" style="text-decoration:none;">
+                        <i class="bi bi-person-circle fs-5 me-1"></i> <span class="d-none d-md-inline">Account</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <div class="container py-5" style="margin-top:10px;">
+        <div class="row">
+            <!-- Left: Images & Buy Buttons (Sticky) -->
+        <div class="col-12 col-md-5 order-1 order-md-1 position-sticky" style="top:100px;align-self:flex-start;z-index:2;">
+               <div id="productCarousel" class="carousel slide mb-3" data-bs-ride="carousel" data-bs-interval="2000" style="max-height:510px;">
+                <div class="carousel-inner rounded shadow" style="max-height:500px;">
+                        <div class="carousel-item active">
+                            <img src="image/p3/1.jpg" class="d-block w-100" alt="OnePlus 11R Front">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="image/p3/2.jpg" class="d-block w-100" alt="OnePlus 11R Back">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="image/p3/3.jpg" class="d-block w-100" alt="OnePlus 11R Side">
+                        </div>
+                         <div class="carousel-item">
+                            <img src="image/p3/4.jpg" class="d-block w-100" alt="OnePlus 11R Side">
+                        </div>
+                         <div class="carousel-item">
+                            <img src="image/p3/5.jpg" class="d-block w-100" alt="OnePlus 11R Side">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+            <div class="d-flex gap-2 mb-3">
+                <button class="btn btn-primary btn-lg flex-fill"><i class="bi bi-cart-plus"></i> <a href="cart.html" class="text-white text-decoration-none">Add to Cart</a></button>
+                <button class="btn btn-success btn-lg flex-fill"><i class="bi bi-bag-check"></i> <a href="cart.html" class="text-white text-decoration-none">Buy Now</a></button>
+            </div>
+        </div>
+            <!-- Right: Product Details (Scrollable) -->
+        <div class="col-12 col-md-7 order-2 order-md-2" style="max-height:calc(100vh - 120px);overflow-y:auto;">
+                <h2>OnePlus 11R (Silver, 128 GB)</h2>
+                     <div class="mb-2">
+                <span class="badge bg-warning text-dark">Best Seller</span>
+                <span class="ms-2 product-rating">4.5 <i class="bi bi-star-fill"></i></span>
+                <span class="text-muted ms-1">(12,345 ratings & 190 reviews)</span>
+            </div>
+                <div class="mb-3">
+                    <span class="text-decoration-line-through text-muted">₹65,999</span>
+                    <span class="h3 text-primary ms-2">₹45,599</span>
+                    <span class="badge bg-danger ms-2">31% OFF</span>
+                </div>
+                <ul class="list-unstyled mb-3">
+                    <li><i class="bi bi-check-circle text-success"></i> 12GB RAM, 256GB Storage</li>
+                    <li><i class="bi bi-check-circle text-success"></i> 50MP Rear Camera</li>
+                    <li><i class="bi bi-check-circle text-success"></i> 6.7" Super Fluid AMOLED</li>
+                    <li><i class="bi bi-check-circle text-success"></i> Snapdragon 8+ Gen 1</li>
+                    <li><i class="bi bi-check-circle text-success"></i> 5000mAh Battery, 100W Fast Charging</li>
+                </ul>
+                <div class="mb-3">
+                    <span class="badge bg-success">In Stock</span>
+                    <span class="ms-3 text-muted">Free Delivery</span>
+                </div>
+                <div class="mb-3">
+                    <span class="offer-badge">Bank Offer</span> 10% off on HDFC Cards & EMI
+                </div>
+                <div class="mb-3">
+                    <span class="offer-badge">Exchange Offer</span> Up to ₹5,000 off on exchange
+                </div>
+                <div class="mb-3">
+                    <span class="offer-badge">Warranty</span> 1 Year Manufacturer Warranty
+                </div>
+                <!-- Product Details Tabs -->
+                <ul class="nav nav-tabs mt-4" id="productTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="specs-tab" data-bs-toggle="tab" data-bs-target="#specs" type="button" role="tab">Specifications</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="desc-tab" data-bs-toggle="tab" data-bs-target="#desc" type="button" role="tab">Description</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button" role="tab">Reviews</button>
+                    </li>
+                </ul>
+                <div class="tab-content tab-content-bordered" id="productTabContent">
+                    <div class="tab-pane fade show active" id="specs" role="tabpanel">
+                        <table class="table spec-table mt-3">
+                            <tbody>
+                                <tr><td>Brand</td><td>OnePlus</td></tr>
+                                <tr><td>Model</td><td>11R</td></tr>
+                                <tr><td>RAM</td><td>12GB</td></tr>
+                                <tr><td>Storage</td><td>256GB</td></tr>
+                                <tr><td>Display</td><td>6.7" Super Fluid AMOLED, 120Hz</td></tr>
+                                <tr><td>Processor</td><td>Snapdragon 8+ Gen 1</td></tr>
+                                <tr><td>Camera</td><td>50MP + 8MP + 2MP Rear, 16MP Front</td></tr>
+                                <tr><td>Battery</td><td>5000mAh, 100W Fast Charging</td></tr>
+                                <tr><td>OS</td><td>OxygenOS based on Android 13</td></tr>
+                                <tr><td>Warranty</td><td>1 Year Manufacturer Warranty</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="tab-pane fade" id="desc" role="tabpanel">
+                        <div class="mt-3">
+                            <p>
+                                The OnePlus 11R is designed for those who demand flagship performance at a competitive price. Featuring a Snapdragon 8+ Gen 1 processor, 12GB RAM, and a stunning 6.7" Super Fluid AMOLED display, this phone delivers a smooth and immersive experience. The triple camera setup ensures you capture every moment in detail, while the 5000mAh battery with 100W fast charging keeps you powered all day.
+                            </p>
+                            <ul>
+                                <li>Flagship-level performance for gaming and multitasking</li>
+                                <li>Premium design with curved display and glass back</li>
+                                <li>Advanced cooling system for sustained performance</li>
+                                <li>Dual stereo speakers with Dolby Atmos</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="reviews" role="tabpanel">
+                        <div class="mt-3">
+                            <h6>Customer Reviews</h6>
+                            <div class="mb-3">
+                                <strong>Rahul S.</strong>
+                                <span class="text-warning ms-2">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </span>
+                                <p class="mb-1">"Superb performance and battery life. The display is gorgeous!"</p>
+                            </div>
+                            <div class="mb-3">
+                                <strong>Priya P.</strong>
+                                <span class="text-warning ms-2">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star"></i>
+                                </span>
+                                <p class="mb-1">"Camera quality is excellent for the price. Fast charging is a game changer."</p>
+                            </div>
+                            <div>
+                                <strong>Amit V.</strong>
+                                <span class="text-warning ms-2">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                </span>
+                                <p class="mb-1">"Good value for money. OxygenOS is smooth and bloat-free."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="card shadow-sm mb-3">
+                    <div class="card-header bg-light">
+                        <strong>Delivery & Seller Info</strong>
+                    </div>
+                    <div class="card-body">
+                        <p><i class="bi bi-truck"></i> Free delivery in 2-4 days</p>
+                        <p><i class="bi bi-arrow-repeat"></i> 7 Days Replacement Policy</p>
+                        <p><i class="bi bi-shield-check"></i> 1 Year Brand Warranty</p>
+                        <hr>
+                        <p class="mb-1"><strong>Sold by:</strong> <span class="text-primary">Galaxy Distributors</span></p>
+                        <p class="mb-1"><strong>GST Invoice Available</strong></p>
+                        <p class="mb-1"><strong>Secure Packaging</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4><i class="bi bi-phone"></i> MobiTech</h4>
+                    <p>Your one-stop destination for the latest smartphones and accessories at the best prices in India. We offer genuine products with manufacturer warranty.</p>
+                    <div class="d-flex mt-3">
+                        <a href="https://www.facebook.com" class="me-3 text-white fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.twitter.com" class="me-3 text-white fs-5"><i class="bi bi-twitter"></i></a>
+                        <a href="https://www.instagram.com" class="me-3 text-white fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.youtube.com" class="text-white fs-5"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none" onclick="showPage('home')">Home</a></li>
+                        <li><a href="products.html" class="text-white text-decoration-none" onclick="showPage('products')">Products</a></li>
+                        <li><a href="categories.html" class="text-white text-decoration-none" onclick="showPage('categories')">Categories</a></li>
+                        <li><a href="deals.html" class="text-white text-decoration-none" onclick="showPage('deals')">Deals</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none" onclick="showPage('about')">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Customer Service</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+                        <li><a href="faq.html" class="text-white text-decoration-none">FAQ</a></li>
+                        <li><a href="return-policy.html" class="text-white text-decoration-none">Returns & Refunds</a></li>
+                        <li><a href="warranty.html" class="text-white text-decoration-none">Warranty</a></li>
+                        <li><a href="shipping-policy.html" class="text-white text-decoration-none">Shipping Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-geo-alt me-2"></i> 123 Tech Street, Rajkot</li>
+                        <li><i class="bi bi-telephone me-2"></i> +91 9876543210</li>
+                        <li><i class="bi bi-envelope me-2"></i> info@mobitech.in</li>
+                    </ul>
+                    <div class="mt-3">
+                        <h5>Newsletter</h5>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your Email">
+                            <button class="btn btn-primary">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <p class="mb-0">&copy; 2025 MobiTech. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <img src="https://www.logo.wine/a/logo/Visa_Inc./Visa_Inc.-Logo.wine.svg" alt="Visa" height="30" class="me-2">
+                    <img src="https://www.logo.wine/a/logo/Mastercard/Mastercard-Logo.wine.svg" alt="Mastercard" height="30" class="me-2">
+                    <img src="https://www.logo.wine/a/logo/PayPal/PayPal-Logo.wine.svg" alt="PayPal" height="30" class="me-2">
+                    <img src="https://www.logo.wine/a/logo/Google_Pay/Google_Pay-Logo.wine.svg" alt="Google Pay" height="30">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Add cart handling script for product page -->
+<script>
+(function(){
+	const CART_KEY = 'mobitech_cart';
+	function loadCart(){ try { return JSON.parse(localStorage.getItem(CART_KEY)) || []; } catch(e){ return []; } }
+	function saveCart(cart){ localStorage.setItem(CART_KEY, JSON.stringify(cart)); updateCartBadge(); }
+	function updateCartBadge(){ const cart = loadCart(); const count = cart.reduce((s,i)=>s + (i.qty||0), 0); document.querySelectorAll('a[href="cart.html"] .badge').forEach(b=> b.innerText = count); }
+	function parsePriceText(text){ if(!text) return 0; const digits = text.replace(/[^0-9]/g,''); return digits ? Number(digits) : 0; }
+	function getProductInfoFromPage(){
+		const titleEl = document.querySelector('.product-title, h1, h2, .h3');
+		const priceEl = document.querySelector('.product-price, .h3, .text-primary');
+		const imgEl = document.querySelector('#productCarousel img') || document.querySelector('img.product-image');
+		const title = titleEl ? titleEl.innerText.trim() : 'Product';
+		const price = priceEl ? parsePriceText(priceEl.innerText) : 0;
+		const image = imgEl ? imgEl.getAttribute('src') : '';
+		const id = (title + '|' + price).slice(0,120);
+		return { id, title, price, image, qty: 1 };
+	}
+	document.addEventListener('click', function(e){
+		const btn = e.target.closest('button');
+		if(!btn) return;
+		const txt = (btn.innerText || '').trim().toLowerCase();
+		if (txt.includes('add to cart')) {
+			e.stopPropagation();
+			const product = getProductInfoFromPage();
+			if(!product) return;
+			const cart = loadCart();
+			const existing = cart.find(item => item.id === product.id);
+			if(existing) existing.qty = (existing.qty || 1) + 1;
+			else cart.push(product);
+			saveCart(cart);
+			const original = btn.innerText;
+			btn.innerText = 'Added';
+			setTimeout(()=> btn.innerText = original, 700);
+		}
+	}, true);
+	updateCartBadge();
+})();
+</script>
+</body>
+</html>

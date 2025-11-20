@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobiTech - Premium Smartphone Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html" onclick="showPage('home')">
+            <img src="image/logo/website.png" alt="MobiTech Logo" style="height:56px;width:auto;" class="mb-2">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html" onclick="showPage('home')">
+                        <i class="bi bi-house-door me-1"></i> Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="products.html" onclick="showPage('products')">
+                        <i class="bi bi-box-seam me-1"></i> Products
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="categories.html" onclick="showPage('categories')">
+                        <i class="bi bi-grid me-1"></i> Categories
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="deals.html" onclick="showPage('deals')">
+                        <i class="bi bi-tags me-1"></i> Deals
+                    </a>
+                </li>
+            </ul>
+               <div class="d-flex">
+                    <div class="input-group me-3">
+                        <input type="text" class="form-control" placeholder="Search products...">
+                        <button class="btn btn-primary" type="button"><i class="bi bi-search"></i></button>
+                    </div>
+                    <a href="wishlist.html" class="me-4 position-relative d-flex align-items-center" onclick="showPage('wishlist')" title="Wishlist" style="background:none;border:none;">
+                        <i class="bi bi-heart-fill fs-5 text-danger"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                    </a>
+                    <a href="cart.html" class="me-4 position-relative d-flex align-items-center" onclick="showPage('cart')" title="Cart" style="background:none;border:none;">
+                        <i class="bi bi-cart4 fs-5 text-primary"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                    </a>
+                    <a href="account.html" class="btn btn-link d-flex align-items-center p-0 m-0" onclick="showPage('account')" title="Account" style="text-decoration:none;">
+                        <i class="bi bi-person-circle fs-5 me-1"></i> <span class="d-none d-md-inline">Account</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container text-center">
+                <h1 class="display-4 fw-bold mb-3">Upgrade Your Mobile Experience</h1>
+                <p class="lead mb-4">Discover the latest smartphones with amazing features and exclusive deals</p>
+                <p class="h3 mb-4"><span class="badge bg-danger">Festive Sale Live Now - Up to 40% Off!</span></p>
+                <a href="products.html" class="btn btn-primary btn-lg px-4 py-2 me-3" onclick="showPage('products')">Shop Now <i class="bi bi-arrow-right"></i></a>
+                <a href="deals.html" class="btn btn-outline-light btn-lg px-4 py-2" onclick="showPage('deals')">View Deals</a>
+            </div>
+        </section>
+
+        <!-- Featured Categories -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h2 class="section-title">Shop By Category</h2>
+                <div class="row text-center">
+                    <div class="col-md-2 col-6 mb-4 category-item">
+                        <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Flagship Phones" class="category-img">
+                        <h5>Flagship</h5>
+                        <p class="text-muted">Premium devices</p>
+                    </div>
+                    <div class="col-md-2 col-6 mb-4 category-item">
+                        <img src="https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-poco-m7-pro-5g-1.jpg" alt="Budget Phones" class="category-img">
+                        <h5>Budget</h5>
+                        <p class="text-muted">Great value</p>
+                    </div>
+                    <div class="col-md-2 col-6 mb-4 category-item">
+                        <img src="https://dlcdnwebimgs.asus.com/gain/B7CAAEAE-B703-45D0-B037-7200CAD1ED5F/w1000/h732" alt="Gaming Phones" class="category-img">
+                        <h5>Gaming</h5>
+                        <p class="text-muted">High performance</p>
+                    </div>
+                    <div class="col-md-2 col-6 mb-4 category-item">
+                        <img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Camera Phones" class="category-img">
+                        <h5>Camera</h5>
+                        <p class="text-muted">Best photography</p>
+                    </div>
+                    <div class="col-md-2 col-6 mb-4 category-item">
+                        <img src="https://images.unsplash.com/photo-1621330396173-e41b1cafd17f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="5G Phones" class="category-img">
+                        <h5>5G</h5>
+                        <p class="text-muted">Next-gen connectivity</p>
+                    </div>
+                    <div class="col-md-2 col-6 mb-4 category-item">
+                        <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Refurbished" class="category-img">
+                        <h5>Refurbished</h5>
+                        <p class="text-muted">Quality checked</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="py-5">
+            <div class="container">
+                <h2 class="section-title">Featured Products</h2>
+                <div class="row">
+                    <!-- Product 1 -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <a href="p1.html" style="text-decoration:none;color:inherit;">
+                        <div class="card product-card h-100">
+                            <span class="discount-badge badge bg-danger">15% OFF</span>
+                            <img src="image/p1/1.jpg" class="card-img-top product-image" alt="Samsung Galaxy S23 Ultra">
+                            <div class="card-body">
+                                <h5 class="card-title">Samsung Galaxy S23 Ultra</h5>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <div>
+                                        <span class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-half"></i>
+                                        </span>
+                                        <span>(124 reviews)</span>
+                                    </div>
+                                    <img src="image/logo/sumsung.jpg" alt="Samsung" class="brand-logo" style="height: 20px;">
+                                </div>
+                                <ul class="specs-list">
+                                    <li>8GB RAM, 256GB Storage</li>
+                                    <li>108MP Triple Camera</li>
+                                    <li>6.8" Dynamic AMOLED 2X</li>
+                                </ul>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <div>
+                                        <span class="text-decoration-line-through text-muted">₹1,24,999</span>
+                                        <h4 class="text-primary mb-0">₹1,04,249</h4>
+                                    </div>
+                                    <a href="p1.html" class="btn btn-primary" onclick="showPage('product-detail')"><i class="bi bi-cart3"></i> Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 2 -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <a href="p2.html" style="text-decoration:none;color:inherit;">
+                        <div class="card product-card h-100">
+                            <span class="discount-badge badge bg-danger">10% OFF</span>
+                            <img src="image/p2/1.jpg" class="card-img-top product-image" alt="Smartphone">
+                            <div class="card-body">
+                                <h5 class="card-title">Apple iPhone 15 </h5>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <div>
+                                        <span class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star"></i>
+                                        </span>
+                                        <span>(98 reviews)</span>
+                                    </div>
+                                    <img src="image/logo/apple.jpg" alt="Apple" class="brand-logo" style="height: 20px;">
+                                </div>
+                                <ul class="specs-list">
+                                    <li>6GB RAM, 128GB Storage</li>
+                                    <li>48MP Main Camera</li>
+                                    <li>6.1" Super Retina XDR OLED</li>
+                                </ul>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <div>
+                                        <span class="text-decoration-line-through text-muted">₹1,29,900</span>
+                                        <h4 class="text-primary mb-0">₹1,16,910</h4>
+                                    </div>
+                                    <a href="#" class="btn btn-primary" onclick="showPage('product-detail')"><i class="bi bi-cart3"></i> Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                        </a>
+                    </div>
+                    
+                    <!-- Product 3 -->
+                    <div class="col-lg-3 col-md-6 col-md-4">
+                                <a href="#" style="text-decoration:none;color:inherit;">
+                        <div class="card product-card h-100">
+                            <span class="discount-badge badge bg-danger">Best Seller</span>
+                            <img src="image/products1/3.webp" class="card-img-top product-image" alt="Smartphone">
+                            <div class="card-body">
+                                <h5 class="card-title">OnePlus 11R</h5>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <div>
+                                        <span class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-half"></i>
+                                        </span>
+                                        <span>(190 reviews)</span>
+                                    </div>
+                                    <img src="image/logo/oneplus.png" alt="OnePlus" class="brand-logo">
+                                </div>
+                                <ul class="specs-list">
+                                    <li>12GB RAM, 256GB Storage</li>
+                                    <li>50MP Rear Camera</li>
+                                    <li>6.7" Super Fluid AMOLED</li>
+                                </ul>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <div>
+                                        <span class="text-decoration-line-through text-muted">₹65,999</span>
+                                        <h4 class="text-primary mb-0">₹45,599</h4>
+                                    </div>
+                                    <a href="#" class="btn btn-primary" onclick="showPage('product-detail')"><i class="bi bi-cart3"></i> Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="card product-card h-100">
+                            <span class="discount-badge badge bg-danger">12% OFF</span>
+                            <img src="image/4.jpg" class="card-img-top product-image" alt="Smartphone">
+                            <div class="card-body">
+                                <h5 class="card-title">OnePlus 11 Pro</h5>
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <div>
+                                        <span class="text-warning">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-half"></i>
+                                        </span>
+                                        <span>(167 reviews)</span>
+                                    </div>
+                                    <img src="image/logo/oneplus.png" alt="OnePlus" class="brand-logo">
+                                </div>
+                                <ul class="specs-list">
+                                    <li>12GB RAM, 256GB Storage</li>
+                                    <li>50MP Hasselblad Camera</li>
+                                    <li>6.7" Fluid AMOLED</li>
+                                </ul>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <div>
+                                        <span class="text-decoration-line-through text-muted">₹69,999</span>
+                                        <h4 class="text-primary mb-0">₹61,599</h4>
+                                    </div>
+                                    <a href="#" class="btn btn-primary" onclick="showPage('product-detail')"><i class="bi bi-cart3"></i> Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-4">
+                    <a href="products.html" class="btn btn-outline-primary btn-lg" onclick="showPage('products')">View All Products <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offers -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h2 class="section-title">Special Offers & Deals</h2>
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <div class="card offer-card h-100">
+                            <div class="row g-0">
+                                <div class="col-md-5">
+                                    <img src="image/products1/4.jpg" class="img-fluid rounded-start h-100" alt="Special Offer" style="object-fit: cover;">
+                                </div>
+                                <div class="col-md-7">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Exchange Offer</h5>
+                                        <p class="card-text">Get up to ₹15,000 off on exchange of your old smartphone. Additional benefits for select models.</p>
+                                        <p class="card-text"><small class="text-muted">Valid till 31st December 2025</small></p>
+                                        <a href="deals.html" class="btn btn-primary" onclick="showPage('deals')">Know More</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <div class="card offer-card h-100">
+                            <div class="row g-0">
+                                <div class="col-md-5">
+                                    <img src="image/p2/1.jpg" class="img-fluid rounded-start h-100" alt="Special Offer" style="object-fit: cover;">
+                                </div>
+                                <div class="col-md-7">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Bank Offer</h5>
+                                        <p class="card-text">10% instant discount on HDFC Bank credit cards. EMI options available starting from ₹1,999/month.</p>
+                                        <p class="card-text"><small class="text-muted">Valid till 30th November 2025</small></p>
+                                        <a href="deals.html" class="btn btn-primary" onclick="showPage('deals')">Know More</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-5">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer" class="testimonial-avatar">
+                                <div>
+                                    <h5 class="mb-0">Rahul Sharma</h5>
+                                    <span class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </span>
+                                </div>
+                            </div>
+                            <p class="mb-0">"I bought the Samsung S23 Ultra from MobiTech and the experience was fantastic. The device was delivered a day early and the pricing was the best I could find online."</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer" class="testimonial-avatar">
+                                <div>
+                                    <h5 class="mb-0">Priya Patel</h5>
+                                    <span class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                    </span>
+                                </div>
+                            </div>
+                            <p class="mb-0">"The exchange offer was amazing! I got ₹12,000 for my old phone and the process was completely hassle-free. Will definitely shop again from MobiTech."</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Customer" class="testimonial-avatar">
+                                <div>
+                                    <h5 class="mb-0">Amit Verma</h5>
+                                    <span class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star"></i>
+                                    </span>
+                                </div>
+                            </div>
+                            <p class="mb-0">"I was hesitant to buy a phone online, but MobiTech's customer support team helped me with all my queries. The device is genuine and came with manufacturer warranty."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4><i class="bi bi-phone"></i> MobiTech</h4>
+                    <p>Your one-stop destination for the latest smartphones and accessories at the best prices in India. We offer genuine products with manufacturer warranty.</p>
+                    <div class="d-flex mt-3">
+                        <a href="https://www.facebook.com" class="me-3 text-white fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.twitter.com" class="me-3 text-white fs-5"><i class="bi bi-twitter"></i></a>
+                        <a href="https://www.instagram.com" class="me-3 text-white fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.youtube.com" class="text-white fs-5"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none" onclick="showPage('home')">Home</a></li>
+                        <li><a href="products.html" class="text-white text-decoration-none" onclick="showPage('products')">Products</a></li>
+                        <li><a href="categories.html" class="text-white text-decoration-none" onclick="showPage('categories')">Categories</a></li>
+                        <li><a href="deals.html" class="text-white text-decoration-none" onclick="showPage('deals')">Deals</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none" onclick="showPage('about')">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Customer Service</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+                        <li><a href="faq.html" class="text-white text-decoration-none">FAQ</a></li>
+                        <li><a href="return-policy.html" class="text-white text-decoration-none">Returns & Refunds</a></li>
+                        <li><a href="warranty.html" class="text-white text-decoration-none">Warranty</a></li>
+                        <li><a href="shipping-policy.html" class="text-white text-decoration-none">Shipping Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-geo-alt me-2"></i> 123 Tech Street, Rajkot</li>
+                        <li><i class="bi bi-telephone me-2"></i> +91 9876543210</li>
+                        <li><i class="bi bi-envelope me-2"></i> info@mobitech.in</li>
+                    </ul>
+                    <div class="mt-3">
+                        <h5>Newsletter</h5>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your Email">
+                            <button class="btn btn-primary">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <p class="mb-0">&copy; 2025 MobiTech. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <img src="https://www.logo.wine/a/logo/Visa_Inc./Visa_Inc.-Logo.wine.svg" alt="Visa" height="30" class="me-2">
+                    <img src="https://www.logo.wine/a/logo/Mastercard/Mastercard-Logo.wine.svg" alt="Mastercard" height="30" class="me-2">
+                    <img src="https://www.logo.wine/a/logo/PayPal/PayPal-Logo.wine.svg" alt="PayPal" height="30" class="me-2">
+                    <img src="https://www.logo.wine/a/logo/Google_Pay/Google_Pay-Logo.wine.svg" alt="Google Pay" height="30">
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

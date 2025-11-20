@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders - MobiTech</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html" onclick="showPage('home')">
+            <img src="image/logo/website.png" alt="MobiTech Logo" style="height:56px;width:auto;" class="mb-2">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html" onclick="showPage('home')">
+                        <i class="bi bi-house-door me-1"></i> Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="products.html" onclick="showPage('products')">
+                        <i class="bi bi-box-seam me-1"></i> Products
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="categories.html" onclick="showPage('categories')">
+                        <i class="bi bi-grid me-1"></i> Categories
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="deals.html" onclick="showPage('deals')">
+                        <i class="bi bi-tags me-1"></i> Deals
+                    </a>
+                </li>
+            </ul>
+                <div class="d-flex">
+                    <div class="input-group me-3">
+                        <input type="text" class="form-control" placeholder="Search products...">
+                        <button class="btn btn-primary" type="button"><i class="bi bi-search"></i></button>
+                    </div>
+                    <a href="wishlist.html" class="me-4 position-relative d-flex align-items-center" onclick="showPage('wishlist')" title="Wishlist" style="background:none;border:none;">
+                        <i class="bi bi-heart-fill fs-5 text-danger"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                    </a>
+                    <a href="cart.html" class="me-4 position-relative d-flex align-items-center" onclick="showPage('cart')" title="Cart" style="background:none;border:none;">
+                        <i class="bi bi-cart4 fs-5 text-primary"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                    </a>
+                    <a href="account.html" class="btn btn-link d-flex align-items-center p-0 m-0" onclick="showPage('account')" title="Account" style="text-decoration:none;">
+                        <i class="bi bi-person-circle fs-5 me-1"></i> <span class="d-none d-md-inline">Account</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Orders Page -->
+    <div class="container" style="margin-top:100px;">
+        <h2 class="section-title mb-4">My Orders</h2>
+        <div class="card mb-4">
+            <div class="card-header bg-light">
+                <h5 class="mb-0"><i class="bi bi-box-seam"></i> Recent Orders</h5>
+            </div>
+            <div class="card-body">
+                <div class="order-card mb-3">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h6>Order #123456</h6>
+                            <p class="text-muted mb-0">Placed on 15 Oct 2025</p>
+                        </div>
+                        <div class="text-end">
+                            <p class="mb-0">₹1,06,249</p>
+                            <span class="badge bg-success">Delivered</span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div>
+                        <p class="mb-0">Samsung Galaxy S23 Ultra (Phantom Black, 256GB)</p>
+                        <p class="mb-0 text-muted">Qty: 1 | IMEI: 123456789012345</p>
+                    </div>
+                    <div class="d-flex justify-content-between mt-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-eye"></i> View Details</a>
+                        <a href="#" class="btn btn-sm btn-outline-success"><i class="bi bi-download"></i> Download Invoice</a>
+                        <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-star"></i> Rate Product</a>
+                    </div>
+                </div>
+                <div class="order-card mb-3">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h6>Order #123457</h6>
+                            <p class="text-muted mb-0">Placed on 10 Sep 2025</p>
+                        </div>
+                        <div class="text-end">
+                            <p class="mb-0">₹15,999</p>
+                            <span class="badge bg-success">Delivered</span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div>
+                        <p class="mb-0">Xiaomi Redmi Note 12 (Ice Blue, 128GB)</p>
+                        <p class="mb-0 text-muted">Qty: 2 | IMEI: 987654321098765</p>
+                    </div>
+                    <div class="d-flex justify-content-between mt-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-eye"></i> View Details</a>
+                        <a href="#" class="btn btn-sm btn-outline-success"><i class="bi bi-download"></i> Download Invoice</a>
+                        <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-star"></i> Rate Product</a>
+                    </div>
+                </div>
+                <div class="order-card mb-3">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h6>Order #123458</h6>
+                            <p class="text-muted mb-0">Placed on 02 Aug 2025</p>
+                        </div>
+                        <div class="text-end">
+                            <p class="mb-0">₹61,599</p>
+                            <span class="badge bg-warning text-dark">Shipped</span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div>
+                        <p class="mb-0">OnePlus 11 Pro (Green, 256GB)</p>
+                        <p class="mb-0 text-muted">Qty: 1 | IMEI: 112233445566778</p>
+                    </div>
+                    <div class="d-flex justify-content-between mt-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-eye"></i> View Details</a>
+                        <a href="#" class="btn btn-sm btn-outline-success"><i class="bi bi-download"></i> Download Invoice</a>
+                        <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-star"></i> Rate Product</a>
+                    </div>
+                </div>
+                <div class="order-card mb-3">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h6>Order #123459</h6>
+                            <p class="text-muted mb-0">Placed on 25 Jul 2025</p>
+                        </div>
+                        <div class="text-end">
+                            <p class="mb-0">₹29,999</p>
+                            <span class="badge bg-danger">Cancelled</span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div>
+                        <p class="mb-0">Realme GT Neo 3 (Sprint White, 128GB)</p>
+                        <p class="mb-0 text-muted">Qty: 1 | IMEI: 998877665544332</p>
+                    </div>
+                    <div class="d-flex justify-content-between mt-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-eye"></i> View Details</a>
+                        <a href="#" class="btn btn-sm btn-outline-success disabled"><i class="bi bi-download"></i> Download Invoice</a>
+                        <a href="#" class="btn btn-sm btn-outline-secondary disabled"><i class="bi bi-star"></i> Rate Product</a>
+                    </div>
+                </div>
+                <div class="order-card mb-3">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h6>Order #123460</h6>
+                            <p class="text-muted mb-0">Placed on 10 Jul 2025</p>
+                        </div>
+                        <div class="text-end">
+                            <p class="mb-0">₹24,499</p>
+                            <span class="badge bg-info text-dark">Out for Delivery</span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div>
+                        <p class="mb-0">Vivo V27 Pro (Magic Blue, 256GB)</p>
+                        <p class="mb-0 text-muted">Qty: 1 | IMEI: 776655443322110</p>
+                    </div>
+                    <div class="d-flex justify-content-between mt-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-eye"></i> View Details</a>
+                        <a href="#" class="btn btn-sm btn-outline-success"><i class="bi bi-download"></i> Download Invoice</a>
+                        <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-star"></i> Rate Product</a>
+                    </div>
+                </div>
+                <div class="order-card mb-3">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h6>Order #123461</h6>
+                            <p class="text-muted mb-0">Placed on 28 Jun 2025</p>
+                        </div>
+                        <div class="text-end">
+                            <p class="mb-0">₹39,999</p>
+                            <span class="badge bg-secondary">Returned</span>
+                        </div>
+                    </div>
+                    <hr>
+                    <div>
+                        <p class="mb-0">Oppo Reno8 Pro (Glazed Green, 256GB)</p>
+                        <p class="mb-0 text-muted">Qty: 1 | IMEI: 665544332211009</p>
+                    </div>
+                    <div class="d-flex justify-content-between mt-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-eye"></i> View Details</a>
+                        <a href="#" class="btn btn-sm btn-outline-success"><i class="bi bi-download"></i> Download Invoice</a>
+                        <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-star"></i> Rate Product</a>
+                    </div>
+                </div>
+                <div class="text-center mt-3">
+                    <a href="#" class="btn btn-outline-primary"><i class="bi bi-arrow-repeat"></i> Load More Orders</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4><i class="bi bi-phone"></i> MobiTech</h4>
+                    <p>Your one-stop destination for the latest smartphones and accessories at the best prices in India. We offer genuine products with manufacturer warranty.</p>
+                   <div class="d-flex mt-3">
+                        <a href="https://www.facebook.com" class="me-3 text-white fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.twitter.com" class="me-3 text-white fs-5"><i class="bi bi-twitter"></i></a>
+                        <a href="https://www.instagram.com" class="me-3 text-white fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.youtube.com" class="text-white fs-5"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none" onclick="showPage('home')">Home</a></li>
+                        <li><a href="products.html" class="text-white text-decoration-none" onclick="showPage('products')">Products</a></li>
+                        <li><a href="categories.html" class="text-white text-decoration-none" onclick="showPage('categories')">Categories</a></li>
+                        <li><a href="deals.html" class="text-white text-decoration-none" onclick="showPage('deals')">Deals</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none" onclick="showPage('about')">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Customer Service</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact Us</a></li>
+                        <li><a href="faq.html" class="text-white text-decoration-none">FAQ</a></li>
+                        <li><a href="return-policy.html" class="text-white text-decoration-none">Returns & Refunds</a></li>
+                        <li><a href="warranty.html" class="text-white text-decoration-none">Warranty</a></li>
+                        <li><a href="shipping-policy.html" class="text-white text-decoration-none">Shipping Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-geo-alt me-2"></i> 123 Tech Street, Rajkot</li>
+                        <li><i class="bi bi-telephone me-2"></i> +91 9876543210</li>
+                        <li><i class="bi bi-envelope me-2"></i> info@mobitech.in</li>
+                    </ul>
+                    <div class="mt-3">
+                        <h5>Newsletter</h5>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your Email">
+                            <button class="btn btn-primary">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <p class="mb-0">&copy; 2025 MobiTech. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <img src="https://www.logo.wine/a/logo/Visa_Inc./Visa_Inc.-Logo.wine.svg" alt="Visa" height="30" class="me-2">
+                    <img src="https://www.logo.wine/a/logo/Mastercard/Mastercard-Logo.wine.svg" alt="Mastercard" height="30" class="me-2">
+                    <img src="https://www.logo.wine/a/logo/PayPal/PayPal-Logo.wine.svg" alt="PayPal" height="30" class="me-2">
+                    <img src="https://www.logo.wine/a/logo/Google_Pay/Google_Pay-Logo.wine.svg" alt="Google Pay" height="30">
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

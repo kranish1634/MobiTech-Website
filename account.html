@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - MobiTech</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html" onclick="showPage('home')">
+            <img src="image/logo/website.png" alt="MobiTech Logo" style="height:56px;width:auto;" class="mb-2">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html" onclick="showPage('home')">
+                        <i class="bi bi-house-door me-1"></i> Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="products.html" onclick="showPage('products')">
+                        <i class="bi bi-box-seam me-1"></i> Products
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="categories.html" onclick="showPage('categories')">
+                        <i class="bi bi-grid me-1"></i> Categories
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="deals.html" onclick="showPage('deals')">
+                        <i class="bi bi-tags me-1"></i> Deals
+                    </a>
+                </li>
+            </ul>
+               <div class="d-flex">
+                    <div class="input-group me-3">
+                        <input type="text" class="form-control" placeholder="Search products...">
+                        <button class="btn btn-primary" type="button"><i class="bi bi-search"></i></button>
+                    </div>
+                    <a href="wishlist.html" class="me-4 position-relative d-flex align-items-center" onclick="showPage('wishlist')" title="Wishlist" style="background:none;border:none;">
+                        <i class="bi bi-heart-fill fs-5 text-danger"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                    </a>
+                    <a href="cart.html" class="me-4 position-relative d-flex align-items-center" onclick="showPage('cart')" title="Cart" style="background:none;border:none;">
+                        <i class="bi bi-cart4 fs-5 text-primary"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                    </a>
+                    <a href="account.html" class="btn btn-link d-flex align-items-center p-0 m-0" onclick="showPage('account')" title="Account" style="text-decoration:none;">
+                        <i class="bi bi-person-circle fs-5 me-1"></i> <span class="d-none d-md-inline">Account</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Account Page -->
+    <div id="account" class="page" style="display: block; min-height: 600px;">
+        <div class="container py-5" style="margin-top: 20px;">
+            <h2 class="section-title">My Account</h2>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="account-sidebar">
+                        <div class="text-center mb-4">
+                            <img src="image\anish.jpg" alt="User" class="rounded-circle mb-2" width="100" height="100">
+                            <h5>Anish Kumar</h5>
+                            <p class="text-muted">anish.kr@gmail.com</p>
+                            <span class="badge bg-success mb-2">Premium Member</span>
+                        </div>
+                        <ul class="account-menu">
+                            <li><a href="#" class="active" onclick="showAccountSection(event, 'profile')"><i class="bi bi-person me-2"></i>Profile Information</a></li>
+                            <li><a href="#" onclick="showAccountSection(event, 'addresses')"><i class="bi bi-geo-alt me-2"></i>Manage Addresses</a></li>
+                            <li><a href="#" onclick="showAccountSection(event, 'pan')"><i class="bi bi-credit-card me-2"></i>PAN Card Information</a></li>
+                            <li><a href="#" onclick="showAccountSection(event, 'orders')"><i class="bi bi-box-seam me-2"></i>My Orders</a></li>
+                            <li><a href="wishlist.html"><i class="bi bi-heart me-2"></i>My Wishlist</a></li>
+                            <li><a href="#" onclick="showAccountSection(event, 'reviews')"><i class="bi bi-star me-2"></i>My Reviews & Ratings</a></li>
+                            <li><a href="#" onclick="showAccountSection(event, 'coupons')"><i class="bi bi-ticket-perforated me-2"></i>My Coupons</a></li>
+                            <li><a href="#" onclick="showAccountSection(event, 'cards')"><i class="bi bi-credit-card-2-front me-2"></i>My Cards</a></li>
+                            <li><a href="login.html"><i class="bi bi-box-arrow-right me-2"></i>Logout</a></li>
+                        </ul>
+                        <div class="mt-4 text-center">
+                            <a href="faq.html" class="btn btn-outline-primary btn-sm"><i class="bi bi-question-circle"></i> Help & FAQ</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <!-- Profile Information Card -->
+                    <div id="profile" class="account-section">
+                        <div class="card mb-4">
+                            <div class="card-header bg-light">
+                                <h5 class="mb-0"><i class="bi bi-person"></i> Profile Information</h5>
+                            </div>
+                            <div class="card-body">
+                                <form>
+                                    <div class="row mb-3">
+                                        <div class="col-md-6">
+                                            <label for="firstName" class="form-label">First Name</label>
+                                            <input type="text" class="form-control" id="firstName" value="Anish">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="lastName" class="form-label">Last Name</label>
+                                            <input type="text" class="form-control" id="lastName" value="Kumar">
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="email" value="anish.kr@gmail.com">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" class="form-control" id="phone" value="+91 9876543210">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="altPhone" class="form-label">Alternate Phone</label>
+                                        <input type="tel" class="form-control" id="altPhone" value="+91 9123456789">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="gender" class="form-label">Gender</label>
+                                        <select class="form-select" id="gender">
+                                            <option selected>Male</option>
+                                            <option>Female</option>
+                                            <option>Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="birthdate" class="form-label">Date of Birth</label>
+                                        <input type="date" class="form-control" id="birthdate" value="2006-05-15">
+                                    </div>
+                                    <button type="submit" class="btn btn-primary"><i class="bi bi-save"></i> Update Profile</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Addresses Card -->
+                    <div id="addresses" class="account-section" style="display:none;">
+                        <div class="card mb-4">
+                            <div class="card-header bg-light">
+                                <h5 class="mb-0"><i class="bi bi-geo-alt"></i> Manage Addresses</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-3">
+                                    <strong>Home Address</strong>
+                                    <p>123 Tech Street, Rajkot, Gujarat, 360001<br>Phone: +91 9876543210</p>
+                                    <button class="btn btn-sm btn-outline-secondary"><i class="bi bi-pencil"></i> Edit</button>
+                                    <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i> Delete</button>
+                                </div>
+                                <div class="mb-3">
+                                    <strong>Office Address</strong>
+                                    <p>456 Business Park, Ahmedabad, Gujarat, 380015<br>Phone: +91 9123456789</p>
+                                    <button class="btn btn-sm btn-outline-secondary"><i class="bi bi-pencil"></i> Edit</button>
+                                    <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i> Delete</button>
+                                </div>
+                                <button class="btn btn-outline-primary"><i class="bi bi-plus-circle"></i> Add New Address</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAN Card Card -->
+                    <div id="pan" class="account-section" style="display:none;">
+                        <div class="card mb-4">
+                            <div class="card-header bg-light">
+                                <h5 class="mb-0"><i class="bi bi-credit-card"></i> PAN Card Information</h5>
+                            </div>
+                            <div class="card-body">
+                                <form>
+                                    <div class="mb-3">
+                                        <label for="panNumber" class="form-label">PAN Number</label>
+                                        <input type="text" class="form-control" id="panNumber" value="ABCDE1234F">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="panName" class="form-label">Name on PAN</label>
+                                        <input type="text" class="form-control" id="panName" value="Anish Kumar">
+                                    </div>
+                                    <button type="submit" class="btn btn-primary"><i class="bi bi-save"></i> Update PAN Info</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Orders Card -->
+                    <div id="orders" class="account-section" style="display:none;">
+                        <div class="card mt-4">
+                            <div class="card-header bg-light">
+                                <h5 class="mb-0"><i class="bi bi-box-seam"></i> Recent Orders</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="order-card mb-3">
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <h6>Order #123456</h6>
+                                            <p class="text-muted mb-0">Placed on 15 Aug 2025</p>
+                                        </div>
+                                        <div class="text-end">
+                                            <p class="mb-0">₹1,06,249</p>
+                                            <span class="badge bg-success">Delivered</span>
+                                        </div>
+                                    </div>
+                                    <hr>
+                                    <div>
+                                        <p class="mb-0">Samsung Galaxy S23 Ultra (Phantom Black, 256GB)</p>
+                                        <p class="mb-0 text-muted">Qty: 1 | IMEI: 123456789012345</p>
+                                    </div>
+                                    <div class="d-flex justify-content-between mt-2">
+                                        <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-eye"></i> View Details</a>
+                                        <a href="#" class="btn btn-sm btn-outline-success"><i class="bi bi-download"></i> Download Invoice</a>
+                                        <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-star"></i> Rate Product</a>
+                                    </div>
+                                </div>
+                                <div class="order-card mb-3">
+                                    <div class="d-flex justify-content-between">
+                                        <div>
+                                            <h6>Order #123457</h6>
+                                            <p class="text-muted mb-0">Placed on 10 Sep 2025</p>
+                                        </div>
+                                        <div class="text-end">
+                                            <p class="mb-0">₹15,999</p>
+                                            <span class="badge bg-success">Delivered</span>
+                                        </div>
+                                    </div>
+                                    <hr>
+                                    <div>
+                                        <p class="mb-0">Xiaomi Redmi Note 12 (Ice Blue, 128GB)</p>
+                                        <p class="mb-0 text-muted">Qty: 2 | IMEI: 987654321098765</p>
+                                    </div>
+                                    <div class="d-flex justify-content-between mt-2">
+                                        <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-eye"></i> View Details</a>
+                                        <a href="#" class="btn btn-sm btn-outline-success"><i class="bi bi-download"></i> Download Invoice</a>
+                                        <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-star"></i> Rate Product</a>
+                                    </div>
+                                </div>
+                                <div class="text-center mt-3">
+                                    <a href="my-orders.html" class="btn btn-outline-primary"><i class="bi bi-box-seam"></i> View All Orders</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Reviews Card -->
+                    <div id="reviews" class="account-section" style="display:none;">
+                        <div class="card mb-4">
+                            <div class="card-header bg-light">
+                                <h5 class="mb-0"><i class="bi bi-star"></i> My Reviews & Ratings</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-4">
+                                    <div class="d-flex align-items-center mb-1">
+                                        <img src="image/p1/1.jpg" alt="Samsung Galaxy S23 Ultra" width="48" height="48" class="rounded me-3 border">
+                                        <div>
+                                            <strong>Samsung Galaxy S23 Ultra</strong>
+                                            <div class="text-warning small">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-half"></i>
+                                            </div>
+                                            <span class="text-muted small">Reviewed on 20 Aug 2025</span>
+                                        </div>
+                                    </div>
+                                    <p class="mb-1 mt-2">"Fantastic camera and display. Battery lasts all day. Highly recommended!"</p>
+                                </div>
+                                <div class="mb-4">
+                                    <div class="d-flex align-items-center mb-1">
+                                        <img src="image/products1/3.webp" alt="OnePlus 11R" width="48" height="48" class="rounded me-3 border">
+                                        <div>
+                                            <strong>OnePlus 11R</strong>
+                                            <div class="text-warning small">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star"></i>
+                                            </div>
+                                            <span class="text-muted small">Reviewed on 12 Sep 2025</span>
+                                        </div>
+                                    </div>
+                                    <p class="mb-1 mt-2">"Great performance for the price. OxygenOS is smooth and fast."</p>
+                                </div>
+                                <div class="mb-4">
+                                    <div class="d-flex align-items-center mb-1">
+                                        <img src="image/p2/1.jpg" alt="Apple iPhone 15" width="48" height="48" class="rounded me-3 border">
+                                        <div>
+                                            <strong>Apple iPhone 15</strong>
+                                            <div class="text-warning small">
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star-fill"></i>
+                                                <i class="bi bi-star"></i>
+                                                <i class="bi bi-star"></i>
+                                            </div>
+                                            <span class="text-muted small">Reviewed on 05 Aug 2025</span>
+                                        </div>
+                                    </div>
+                                    <p class="mb-1 mt-2">"Smooth experience, but expected better battery life."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Coupons Card -->
+                    <div id="coupons" class="account-section" style="display:none;">
+                        <div class="card mb-4">
+                            <div class="card-header bg-light">
+                                <h5 class="mb-0"><i class="bi bi-ticket-perforated"></i> My Coupons</h5>
+                            </div>
+                            <div class="card-body">
+                                <p>No active coupons available.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Saved Cards Card -->
+                    <div id="cards" class="account-section" style="display:none;">
+                        <div class="card mb-4">
+                            <div class="card-header bg-light">
+                                <h5 class="mb-0"><i class="bi bi-credit-card-2-front"></i> Saved Cards</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-3">
+                                    <strong><i class="bi bi-credit-card"></i> Visa ending 1234</strong>
+                                    <p>Expiry: 08/27</p>
+                                    <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i> Remove</button>
+                                </div>
+                                <div class="mb-3">
+                                    <strong><i class="bi bi-credit-card"></i> MasterCard ending 5678</strong>
+                                    <p>Expiry: 11/26</p>
+                                    <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i> Remove</button>
+                                </div>
+                                <button class="btn btn-outline-primary"><i class="bi bi-plus-circle"></i> Add New Card</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4><i class="bi bi-phone"></i> MobiTech</h4>
+                    <p>Your one-stop destination for the latest smartphones and accessories at the best prices in India. We offer genuine products with manufacturer warranty.</p>
+                   <div class="d-flex mt-3">
+                        <a href="https://www.facebook.com" class="me-3 text-white fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="https://www.twitter.com" class="me-3 text-white fs-5"><i class="bi bi-twitter"></i></a>
+                        <a href="https://www.instagram.com" class="me-3 text-white fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="https://www.youtube.com" class="text-white fs-5"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-geo-alt me-2"></i> 123 Tech Street, Rajkot</li>
+                        <li><i class="bi bi-telephone me-2"></i> +91 9876543210</li>
+                        <li><i class="bi bi-envelope me-2"></i> info@mobitech.in</li>
+                    </ul>
+                   
+                </div>
+            </div>
+            <hr class="bg-light">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <p class="mb-0">&copy; 2025 MobiTech. All rights reserved.</p>
+                </div>
+               
+            </div>
+        </div>
+    </footer>
+    <script>
+function showAccountSection(e, sectionId) {
+    e.preventDefault();
+    // Hide all sections
+    document.querySelectorAll('.account-section').forEach(function(sec) {
+        sec.style.display = 'none';
+    });
+    // Remove active class from all menu links
+    document.querySelectorAll('.account-menu a').forEach(function(link) {
+        link.classList.remove('active');
+    });
+    // Show selected section
+    var section = document.getElementById(sectionId);
+    if (section) section.style.display = 'block';
+    // Set active class on clicked link
+    if (e.target.tagName === 'A') {
+        e.target.classList.add('active');
+    } else if (e.target.parentElement.tagName === 'A') {
+        e.target.parentElement.classList.add('active');
+    }
+}
+</script>
+</body>
+</html>
